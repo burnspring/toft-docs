@@ -29,7 +29,12 @@ in **Admin → Integrations**, like any other integration.
    Prices are filled in from the published list; correct them if your account is
    billed differently. **A model not on the list is refused**, whatever the
    provider would answer.
-3. **Attach it to apps.** On an app's **Integrations** tab, attach the
+3. **Name the labels apps call.** Apps never name a model id: they call a
+   **label**, and the connection's **Labels** list says which model each label
+   calls. The first model you add becomes `default`, the label every app can
+   call. Add others — `fast`, `summary` — and point each at a model on the list.
+   Lowercase letters, digits and hyphens, starting with a letter.
+4. **Attach it to apps.** On an app's **Integrations** tab, attach the
    connection. The app picks it up on its next start.
 
 Your role needs Bedrock model access in the region (`bedrock:InvokeModel` and
@@ -48,13 +53,45 @@ Days and months are UTC. A budget is checked before each call, and a call's cost
 is known only when it ends, so an app can go past its budget by the calls it
 already has open — at most eight at once.
 
+## Changing and retiring models
+
+Point a label at a different model and every app calling it uses the new model
+from its next call — nothing is redeployed or restarted. To retire a model,
+**repoint, then remove**: Toft refuses to remove or switch off a model a label
+still points at, and says which labels.
+
+Two more refusals keep apps working:
+
+- `default` cannot be deleted. Point it somewhere else instead.
+- On Bedrock, a label an app has called with `InvokeModel` in the last 30 days
+  cannot be pointed at a model that only takes Converse (anything not
+  Anthropic's). Toft names the apps that would break.
+
+An app that sends a model id, or a name that is not a label, is refused
+`label_unknown` with the list of labels it can call.
+
 ## What you can see
 
-- **Admin → Integrations** shows spend through the model gateway per app over the
-  last month.
-- An app's **Integrations** tab shows its spend today and this month, its budget,
-  and its recent calls: model, tokens, cost, and which job run made each call.
-- Toft records tokens and cost, **never the prompt or the reply**.
+- **Admin → Integrations** shows spend through the model gateway over any range —
+  this month, last month, the last 3 or 12 months, or two dates you choose —
+  grouped by app, owner, connection, model or label, and by day, week or month.
+  **Export CSV** downloads the same rows. A range that includes today keeps
+  updating while the page is open.
+- Spend is attributed to the app's **owner at the time of the call**, so
+  transferring an app does not move its past spend. An app owned by a person rolls
+  up to that person, not a team.
+- Deleted apps, connections, groups and people stay in the report, marked
+  deleted. A deleted person is shown as *a deleted user*.
+- Calls are kept for thirteen months, this month included; after that their
+  spend is kept month by month, with no end. Daily and weekly views reach back
+  thirteen months; monthly views reach back as far as there is spend.
+- An app's **Integrations** tab shows its spend today and this month against its
+  budget, the labels it can call, its last twelve months, and its recent calls:
+  label, model, tokens, cost, and which job run made each call. The app's owners
+  and editors see this too, and `toft models <app>` lists the labels from the
+  command line.
+- Toft records tokens and cost, **never the prompt or the reply**. The figures are
+  an estimate at the connection's rates, not the provider's bill.
 
 Spend shown here is only what went through Toft. An app that keeps its own key
 and calls a provider directly is not counted, and Toft cannot stop it from doing
@@ -64,4 +101,4 @@ so.
 
 Detach the connection from an app, or switch the attachment off: the app's next
 call is refused. A call already streaming is allowed to finish. Changes to the
-model list, budgets and the policy are in the audit log.
+model list, the labels, budgets and the policy are in the audit log.
