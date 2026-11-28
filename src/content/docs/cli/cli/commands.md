@@ -87,6 +87,7 @@ stream piped, none of this happens and you get the plain behaviour.
 | [`env`](#toft-env) | The app's environment variables. |
 | [`visibility`](#toft-visibility) | Who may open the app. |
 | [`hostname`](#toft-hostname) | The app's own hostname (administrators). |
+| [`models`](#toft-models) | The model labels the app may call. |
 | [`deployments`](#toft-deployments) | The app's deployment history, and pruning it. |
 | [`delete`](#toft-delete) | Delete an app. |
 | [`job`](#toft-job) | Jobs: run, rerun, wait for and read the work your app declares in `toft.toml`. |
@@ -703,6 +704,21 @@ Administrators only. Switching on or off rebuilds the running code at its new
 address; the old address serves until that finishes, then redirects. `--json`
 returns `app`, `hostname`, `hostname_enabled`, `public_url` and `changed`. See
 [An app on its own hostname](../../../admin/apps/hostnames/).
+
+## `toft models`
+
+```bash
+toft models                 # this directory's app
+toft models sales-dash      # another app
+```
+
+The labels the app may call through Toft's model gateway — what its code names in
+place of a model id — with the model each one calls now and its price per million
+tokens. `default *` is the label every app can call. Empty means no model
+connection is attached and switched on; an administrator attaches Amazon Bedrock
+or OpenRouter on the app's Integrations tab. For the app's owners and editors; a
+deploy key cannot read it. `--json` prints one object per label. See
+[Calling a model](../../sdk/models/).
 
 ## `toft deployments`
 
