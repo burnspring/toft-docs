@@ -1,10 +1,10 @@
 ---
 title: Settings reference
-description: All 107 install-wide settings by API name, grouped by the admin page that renders them.
+description: All 110 install-wide settings by API name, grouped by the admin page that renders them.
 ---
 
 Every install-wide setting, by the name the API uses, grouped by the page that
-renders it. There are **107**. Settings for one app are on that app's own pages
+renders it. There are **110**. Settings for one app are on that app's own pages
 and are not listed here.
 
 | | |
@@ -165,9 +165,12 @@ variable underneath are the [operating dials](../../config/operating-dials/).
 | Setting | Label | What it does |
 |---|---|---|
 | `integration_connections` | Connections | One credential for one place. Each connection is attached to apps separately. |
-| `integration_catalog` | What you can connect | Everything this version can send to. |
+| `integration_catalog` | What you can connect | Everything this version can send to or call. |
 | `integrations_retain_bodies` | Keep message bodies | When off, the log keeps a checksum of each message, not its text. |
 | `integrations_retention_days` | Keep the integration log for | At least 30 days. |
+| `models_daily_usd` | Daily budget per app | US dollars each app may spend through the model gateway per UTC day. Blank is no limit. |
+| `models_monthly_usd` | Monthly budget per app | The same per UTC month. An app’s own budget, set on its Integrations tab, replaces both. |
+| `models_on_exceeded` | When a budget is spent | Refuse the app’s next call, or let it through and log it. |
 
 ## Admin → Features
 
