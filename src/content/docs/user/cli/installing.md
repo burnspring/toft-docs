@@ -39,6 +39,6 @@ There is no `--token` flag, so a key never lands in shell history. Set `TOFT_URL
 
 `toft` warns on stderr within 14 days of your key expiring. After that, commands exit with code 3 until you sign in again.
 
-`toft login --forget <install>` removes the key from this machine but does not revoke it — do that under **Your account → Credentials**.
+`toft login --forget <install>` removes the key from this machine but does not revoke it — do that under **Your account → API keys**.
 
 More options: [Signing in](../../../cli/cli/signing-in/) in the CLI & SDK guide.
