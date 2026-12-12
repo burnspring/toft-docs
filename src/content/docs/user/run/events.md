@@ -36,3 +36,29 @@ Every event has a time, a kind and a severity, and you can filter on each. An ev
 | **Old versions removed** | Old deployments were deleted to keep **Deployments to keep**; names which. Informational, never emailed. |
 
 Events are pruned after a period your administrator sets.
+
+## Fix with Garth
+
+If your organization runs Garth and your administrator has told Toft where it
+is, a failure you can fix in code offers **Fix with Garth**: on a failed
+deployment's **⋯** menu (**Deployments** tab), on the **⋯** menu of a job run
+that failed, timed out or ran out of memory (**Automation** tab), and beside an open event here — a
+failed deploy, a crash, a restart loop, a memory kill or a failed job run.
+You see it if you can edit the app and the app deploys from a git
+repository. Uploaded apps, Gallery apps and apps an administrator has locked
+don't get it.
+
+It opens Garth in a new tab, naming the failure. Nothing happens until you
+click there: Garth then starts a session from the branch the app deploys
+from, and the agent's first step is to read the failure's log.
+
+When the fix is ready, **Ship** in Garth pushes it onto that branch and
+redeploys your app. **It goes live with no review in between**, so read what
+the agent changed before you ship. Your git host's branch protection still
+applies. If the new version misbehaves, **Roll back** in the same session
+puts the previous deployment back. The fix stays on the branch, so the next
+deploy from it brings it back unless you revert it.
+
+The link carries the failure's id, never its log, so it is safe to paste
+somewhere. Anyone who follows it still needs their own access in Garth and
+Toft.
