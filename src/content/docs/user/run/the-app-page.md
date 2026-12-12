@@ -14,8 +14,8 @@ Everything about one app lives on its page. You see only the tabs your role and 
 | **Deployments** | Every deploy, rollback | Editors |
 | **Dependencies** | Packages and policy findings, when the install has a policy | Editors |
 | **Integrations** | What the app may send, and where | Editors |
-| **Access** | Visibility, sharing, access requests | Whoever may share |
-| **Settings** | Name, source, runtime, variables, [viewer identity](../../../admin/apps/viewer-identity/) (changed by an administrator), deletion | Editors |
+| **Access** | Visibility, sharing, access requests, [viewer identity](../../../admin/apps/viewer-identity/) (changed by an administrator), embedding | Whoever may share |
+| **Settings** | Name, source, runtime, environment variables, deletion | Editors |
 
 ## Overview
 

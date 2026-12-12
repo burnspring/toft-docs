@@ -10,8 +10,8 @@ until then.
 
 ## Turning it on
 
-- **In the app:** the app's **Settings** tab, **Can see who is viewing**. Editors
-  see the switch; only an administrator can change it.
+- **In the app:** the app's **Access** tab, **Viewer identity → Can see who is viewing**.
+  Whoever may share the app sees the switch; only an administrator can change it.
 - **From the API:** `PATCH /api/v1/apps/{id}` with `{"viewer_identity": true}`,
   as an administrator. Anyone else is refused with a hint to ask an
   administrator.
