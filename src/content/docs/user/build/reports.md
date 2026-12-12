@@ -20,7 +20,7 @@ The schedule versions with your code: change it in a commit, and remove the
 table to remove it. `toft check` shows the schedule and its next run before you
 deploy. A schedule may fire at most once an hour.
 
-The app's **Settings** tab shows it under **Re-render on a schedule**, with its
+The app's **Automation** tab shows it under **Schedules → Re-render on a schedule**, with its
 next run. **Pause** stops it until the next deploy; **Resume** starts it again.
 
 A re-render is a full deploy of the app's branch: the code is fetched again,
