@@ -15,7 +15,7 @@ setting by its words, and offers only what the sidebar shows.
 | **[System checks](../../operate/checks/)** | `/admin/checks` | What this install can and cannot do, checked live. |
 | **[Processes](../../operate/health-and-processes/)** | `/admin/processes` | Host CPU, memory and disk, every running workload, the build queue, who is signed in. |
 
-## Apps
+## Estate
 
 | Page | Address | Answers |
 |---|---|---|
@@ -30,7 +30,7 @@ setting by its words, and offers only what the sidebar shows.
 | Page | Address | Answers |
 |---|---|---|
 | **[Settings](../settings/)** | `/admin/settings` | Where apps run, what they may use, how long history is kept. |
-| **[Features](../../capabilities/optional/)** | `/admin/features` | Optional capabilities this build offers, and which are on. |
+| **[Features](../../capabilities/optional/)** | `/admin/features` | The optional capabilities an administrator can switch off, and which are on. |
 | **[Email](../../capabilities/email/)** | `/admin/email` | The mail relay, and which notifications are sent. |
 | **[Telemetry](../../capabilities/telemetry/)** | `/admin/telemetry` | Where traces and metrics go, and whether that works. |
 | **[Integrations](../../capabilities/integrations/)** | `/admin/integrations` | What apps may send, and through which channel. |
@@ -40,11 +40,12 @@ setting by its words, and offers only what the sidebar shows.
 
 | Page | Address | Answers |
 |---|---|---|
+| **[People](../../identity/users-and-roles/)** | `/admin/people` | Everyone on the install. A person's page shows their apps, groups, keys, sign-in history and everything they can reach. `/people` redirects here. |
 | **[Authentication](../../identity/providers/)** | `/admin/authentication` | How people sign in; sessions; unused accounts. |
 | **[Sources](../../security/sources/)** | `/admin/sources` | Which repositories this install deploys from. |
 | **[Dependencies](../../security/dependencies/)** | `/admin/dependencies` | Which third-party packages may run, and what was found. |
 | **[Publisher requests](../../identity/users-and-roles/)** | `/admin/publisher-requests` | People asking to be allowed to deploy. |
-| **[Reach](../../apps/reach/)** | `/admin/reach` | What each app holds, and which apps hold each thing. |
+| **[Reach](../../apps/reach/)** | `/admin/reach` | Who can see apps without a grant ([anonymous access](../../security/anonymous/), [the listing](../../apps/listing/)); what each app holds, and which apps hold each thing. |
 | **[Compliance](../../security/compliance/)** | `/admin/compliance` | What this install tells an assessor, with evidence. |
 | **[Credentials](../../capabilities/credentials/)** | `/admin/credentials` | Values an app uses but its owner never sees. |
 | **[API keys](../../security/keys/)** | `/admin/api-keys` | Every personal key, and how to stop one. |
@@ -71,6 +72,5 @@ redirect to Automation.
 
 | Page | What it is |
 |---|---|
-| **People** | Everyone on the install. A person's page shows their apps, groups, keys, sign-in history and everything they can reach. |
 | **[Documentation](../../capabilities/documentation/)** | Links to the guides for this install's version, and the knowledge base. |
 | **[Gallery](../../capabilities/gallery/)** | What can be installed from the catalog. |

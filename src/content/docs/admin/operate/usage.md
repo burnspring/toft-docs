@@ -30,7 +30,7 @@ visits, or 400 days when it keeps them forever.
 ### Counting anonymous browsers
 
 Counting is **off** until you turn on **Count anonymous browsers** under
-**Admin → Authentication → Anonymous access**. While it is on:
+**Admin → Reach → Anonymous access**. While it is on:
 
 - A browser that opens an app without signing in gets a cookie,
   `toft_visitor`, holding a random ID. It lasts 13 months and is never renewed.

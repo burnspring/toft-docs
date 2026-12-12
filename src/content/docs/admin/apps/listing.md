@@ -5,7 +5,7 @@ description: Whether signed-in people can discover apps they cannot open, the li
 
 ## The install-wide switch
 
-**Admin → Authentication → Everyone signed in can see every app**
+**Admin → Reach → Everyone signed in can see every app**
 (`apps_listable_to_authenticated`). **On by default**, including on upgraded
 installs.
 
