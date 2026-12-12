@@ -63,7 +63,7 @@ key instead:
 printf '%s' "$TOFT_KEY" | toft login --token-stdin https://toft.example.com
 ```
 
-Use a personal key (`toftu_`, **Your account → Credentials**) for an agent
+Use a personal key (`toftu_`, **Your account → API keys**) for an agent
 working on your behalf, or a deploy key (`toftd_`, **Admin → Deploy keys**) for
 one running unattended. See [Signing in](../signing-in/).
 

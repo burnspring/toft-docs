@@ -12,7 +12,7 @@ Pick a key by **who it belongs to**. The prefix tells you which kind you hold.
 
 ## Personal keys
 
-`toft login` and [RStudio](../../deploy/from-rstudio/) create one for you. To make one yourself, open **Your account → Credentials** and choose a name, scope and expiry (30 days to never). You can hold 10, and see when each was last used.
+`toft login` and [RStudio](../../deploy/from-rstudio/) create one for you. To make one yourself, open **Your account → API keys** and choose a name, scope and expiry (30 days to never). You can hold 10, and see when each was last used.
 
 A personal key acts as you, on every app you can reach — treat it like a password.
 
