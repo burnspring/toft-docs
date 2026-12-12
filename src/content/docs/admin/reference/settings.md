@@ -43,6 +43,7 @@ variable underneath are the [operating dials](../../config/operating-dials/).
 | `r_package_repository` | R package repository | Where R builds install packages from. Leave blank to use the install default. | — |
 | `log_level` | Platform log level | How much the platform logs about itself. | — |
 | `app_log_copy_uncapped` | Copy every line of app output | Lifts the 100-lines-a-second cap on each shared app's output reaching the platform's log. Off by default. When on, one app's volume can slow every app's requests. | — |
+| `new_apps_viewer_identity` | New apps can see who is viewing | Each app created from now on can ask for its viewer’s name, email and groups. Off by default. Apps that already exist are unchanged either way; each keeps its own switch on its Access tab. | — |
 | `notebook_render_timeout_seconds` | Let a notebook render for | How long a notebook may take to render during a deploy. Past this, the deploy fails. | 60–3,600 seconds |
 | `report_delivery_min_interval_minutes` | Email one report at most every | The shortest gap between two deliveries of one report. 0 removes the floor. | — |
 | `build_timeout_seconds` | Let a build command run for | How long one build step may take. Past this, the deploy fails. | 60–3,600 seconds |

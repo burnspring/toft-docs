@@ -6,7 +6,7 @@ description: Where an administrator lets an app learn who is viewing it, and wha
 Every request Toft forwards tells an app **what the caller may do** to it. An app
 learns **who the caller is** — their name, email and groups — only when an
 administrator turns on viewer identity for that app. It is off for every app
-until then.
+until then, unless an administrator has made it the default for new apps.
 
 ## Turning it on
 
@@ -17,6 +17,23 @@ until then.
   administrator.
 
 Each change is recorded on Admin → Activity as `app.viewer_identity.change`.
+
+## Making it the default for new apps
+
+**Admin → Settings → Execution → New apps can see who is viewing.** When on, every
+app created afterwards starts with viewer identity on — however it was created:
+from a repository, an upload, the Gallery or an import. It is still a setting of
+each app:
+
+- **Apps that already exist are not changed**, when you turn the default on or off.
+  Turn it on for one on its Access tab.
+- **An app created while the default is on keeps it** after you turn the default
+  off. Turn it off for one on its Access tab.
+- Each app that starts with it on has its own `app.viewer_identity.change` row on
+  Admin → Activity, by *System*, so you can still see which apps can see their
+  viewers and since when.
+
+The person creating the app cannot choose it either way; the default is yours.
 
 ## What it does not cover
 
