@@ -10,15 +10,16 @@ The **Settings** tab holds everything you can change about an app.
 | Section | Contains |
 |---|---|
 | **Identity** | Name, slug, app ID, tags |
-| **Source & deploys** | Repository, branch, folder, auto-deploy, git token |
-| **Runtime** | Language version, execution mode, sleep, memory, credentials, environment variables |
+| **Source & deploys** | Repository, branch, folder, auto-deploy, git token, how many deployments are kept |
+| **Runtime** | Language version, execution mode, sleep, memory, CPU |
+| **Environment** | Credentials an administrator attached, environment variables |
 | **Notifications** | Email maintainers when the app breaks. Governs failure emails only, a job's per-run failure email included; a job with `notify = "always"` still gets its success email |
 | **Data** | The app's saved data |
 | **Danger zone** | Transfer ownership, delete |
 
 ## Environment variables
 
-Set them under **Runtime → Environment variables**, or from a terminal with [`toft env set`](../../../cli/cli/commands/#toft-env). They are stored encrypted and read the usual way, such as `os.environ["API_KEY"]` or `process.env.API_KEY`. Click the lock icon to make a value **sensitive**: it can be replaced but never shown again. A sensitive variable with no value yet shows **not set**. Removing a row deletes the variable.
+Set them under **Environment → Environment variables**, or from a terminal with [`toft env set`](../../../cli/cli/commands/#toft-env). They are stored encrypted and read the usual way, such as `os.environ["API_KEY"]` or `process.env.API_KEY`. Click the lock icon to make a value **sensitive**: it can be replaced but never shown again. A sensitive variable with no value yet shows **not set**. Removing a row deletes the variable.
 
 Saving doesn't restart the app. A **Saved, but not running yet** notice offers **Restart to apply**.
 

@@ -7,7 +7,7 @@ Some values your app needs aren't yours to hold: a warehouse password, a shared 
 
 ## What you see
 
-Under **Settings → Runtime → Credentials**, each attached credential shows its name and the keys it supplies, such as `DATABASE_URL` or `WAREHOUSE_PASSWORD`. Never the values: no route returns them, to anybody.
+Under **Settings → Environment → Credentials**, each attached credential shows its name and the keys it supplies, such as `DATABASE_URL` or `WAREHOUSE_PASSWORD`. Never the values: no route returns them, to anybody.
 
 ## What your app sees
 

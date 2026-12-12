@@ -48,7 +48,7 @@ running app's directory does not survive a restart.
 
 ## How many are kept
 
-On the **Settings** tab, **Delete old deployments automatically** keeps the
+On the **Settings** tab, under **Source & deploys**, **Delete old deployments automatically** keeps the
 newest deployments up to **Deployments to keep** (the serving one included), within
 your install's limit. The default is 3, so out of the box there are two earlier
 deployments to roll back to — how far back `toft rollback` reaches is exactly
