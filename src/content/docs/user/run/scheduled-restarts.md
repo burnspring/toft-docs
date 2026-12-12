@@ -31,9 +31,9 @@ an app that keeps crashing — only a person's restart or a deploy does that.
 Each scheduled restart is recorded in the app's audit trail as done by the
 system.
 
-## On the Settings tab
+## On the Automation tab
 
-**Settings → Runtime → Restart on a schedule** shows the schedule, its next run
+**Automation → Schedules → Restart on a schedule** shows the schedule, its next run
 and what the last one did: restarted, skipped (and why), or failed (and the
 error). **Pause** stops it until the next deploy; **Resume** starts it again.
 To change or remove the schedule, edit `[restart]` in `toft.toml` and deploy —

@@ -4,8 +4,8 @@ description: Everything an app has been given, the estate-wide view of it, and w
 ---
 
 **Admin → Reach** answers the first two questions of an incident: **what has
-this app been given**, and **which apps hold this thing**. Each app also has a
-**Reach** tab. Everything shown was already stored; nothing new is collected.
+this app been given**, and **which apps hold this thing**. Each app's Overview
+also ends with **What this app can reach**. Everything shown was already stored; nothing new is collected.
 
 ## What it lists
 
@@ -50,5 +50,5 @@ has no network policy. The page says so above the list.
 
 | Read | Who |
 |---|---|
-| An app's **Reach** tab (`GET /api/v1/apps/{id}/reach`) | Anyone who can edit the app. A viewer gets `403`. |
+| An app's **What this app can reach** section on Overview (`GET /api/v1/apps/{id}/reach`) | Anyone who can edit the app. A viewer gets `403`. |
 | **Admin → Reach** (`GET /api/v1/admin/estate/reach`) | Administrators only; `404` to everyone else. Refused to every API key, deploy keys included. |
