@@ -3,7 +3,7 @@ title: Anonymous access
 description: One switch that decides whether any app on this install can be opened without signing in.
 ---
 
-`public_apps_enabled` on **Admin → Authentication** decides whether anything on
+`public_apps_enabled` on **Admin → Reach** decides whether anything on
 this install is reachable without signing in. It is **on by default**.
 
 ## What off does
