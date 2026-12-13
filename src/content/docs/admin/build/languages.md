@@ -20,10 +20,10 @@ family's default.
 |---|---|---|
 | Python | 3.15, 3.14, 3.13 | 3.15 |
 | Node | 26, 24, 22 | 26 |
-| Go | 1.27, 1.26.9 | 1.27 |
+| Go | 1.27, 1.26.12 | 1.27 |
 | R | 4.6, 4.5, 4.4 (Posit builds, `/opt/R/<version>`) | 4.6 |
 
-Quarto 1.10.19 is in the same image. Python 3.12 and R 4.3 are not offered: an
+Quarto 1.10.20 is in the same image. Python 3.12 and R 4.3 are not offered: an
 app pinned to either is refused at its next deploy and keeps running until then.
 
 ## What an app may ask for
